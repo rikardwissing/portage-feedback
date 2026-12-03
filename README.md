@@ -1,6 +1,6 @@
 # Portage feedback
 
-Bug reports and feature requests for [Portage](https://portage.rikard.dev), the media server player for iPhone, iPad and Mac.
+Bug reports and feature requests for [Portage](https://portageplayer.com), the media server player for iPhone, iPad and Mac.
 
 - [Report a problem](../../issues/new?template=bug.yml)
 - [Suggest a feature](../../issues/new?template=feature.yml)
